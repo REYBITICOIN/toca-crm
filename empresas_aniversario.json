@@ -1,0 +1,806 @@
+{
+ "data": "0704",
+ "empresas": [
+  {
+   "cnpj": "01951916000190",
+   "nome": "DISTRIBUIDORA ANCHIETA",
+   "ramo": "Comércio atacadista de artigos de armarinho",
+   "municipio": "TEIXEIRA DE FREITAS",
+   "uf": "BA",
+   "telefone": "7399750993",
+   "whatsapp": null,
+   "anos": 29
+  },
+  {
+   "cnpj": "01960414000125",
+   "nome": "SILVIO ALVES RAMOS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "GOIANIA",
+   "uf": "GO",
+   "telefone": "6239414392",
+   "whatsapp": null,
+   "anos": 29
+  },
+  {
+   "cnpj": "03939312000153",
+   "nome": "LOJAO DAS CONFECCOES",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "PATU",
+   "uf": "RN",
+   "telefone": "8496493738",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "03942674000101",
+   "nome": "MODA CHIC RESTINGA LTDA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "RESTINGA",
+   "uf": "SP",
+   "telefone": "1692038972",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "05748326000115",
+   "nome": "DAGMAR OELKE",
+   "ramo": "Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias",
+   "municipio": "BENEDITO NOVO",
+   "uf": "SC",
+   "telefone": "473850068",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "05754937000176",
+   "nome": "D. P. CONFECCOES",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "MANAUS",
+   "uf": "AM",
+   "telefone": "9281618920",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "05827552000191",
+   "nome": "OBJETIVA MODA INTIMA",
+   "ramo": "Confecção de roupas íntimas",
+   "municipio": "VITORIA DA CONQUISTA",
+   "uf": "BA",
+   "telefone": "7734252768",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "04532924000190",
+   "nome": "REI DO PANO",
+   "ramo": "Comércio varejista de tecidos",
+   "municipio": "MACHADINHO D'OESTE",
+   "uf": "RO",
+   "telefone": "6935812278",
+   "whatsapp": null,
+   "anos": 25
+  },
+  {
+   "cnpj": "04540840000106",
+   "nome": "LEMMER CONFECCOES LTDA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "ARARANGUA",
+   "uf": "SC",
+   "telefone": "4835241363",
+   "whatsapp": null,
+   "anos": 25
+  },
+  {
+   "cnpj": "61189288017669",
+   "nome": "LOJAS MARISA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "FORTALEZA",
+   "uf": "CE",
+   "telefone": "8533923680",
+   "whatsapp": null,
+   "anos": 29
+  },
+  {
+   "cnpj": "39032123000140",
+   "nome": "BAZAR QUASE TUDO",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "CAMPINAS",
+   "uf": "SP",
+   "telefone": "1932123338",
+   "whatsapp": null,
+   "anos": 36
+  },
+  {
+   "cnpj": "60182904000107",
+   "nome": "TEXTILNOVA FIACAO LTDA EM RECUPERACAO JUDICIAL",
+   "ramo": "Preparação e fiação de fibras de algodão",
+   "municipio": "GUAXUPE",
+   "uf": "MG",
+   "telefone": "3535515921",
+   "whatsapp": null,
+   "anos": 60
+  },
+  {
+   "cnpj": "63922082000141",
+   "nome": "VENIA VENITUM",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "SAO PAULO",
+   "uf": "SP",
+   "telefone": "1132281959",
+   "whatsapp": null,
+   "anos": 36
+  },
+  {
+   "cnpj": "08721805000136",
+   "nome": "JET SET LANCAMENTOS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "CAMPINA GRANDE",
+   "uf": "PB",
+   "telefone": "8333413397",
+   "whatsapp": null,
+   "anos": 52
+  },
+  {
+   "cnpj": "14010326000104",
+   "nome": "ARMARINHO MARIVANE",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "ESPLANADA",
+   "uf": "BA",
+   "telefone": "7598124791",
+   "whatsapp": null,
+   "anos": 40
+  },
+  {
+   "cnpj": "34069773000146",
+   "nome": "MIRA MODAS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "SERRA DO RAMALHO",
+   "uf": "BA",
+   "telefone": "7791918363",
+   "whatsapp": null,
+   "anos": 36
+  },
+  {
+   "cnpj": "34070193000179",
+   "nome": "DANGEL CONFECCOES",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "TEOFILANDIA",
+   "uf": "BA",
+   "telefone": "7591750595",
+   "whatsapp": null,
+   "anos": 36
+  },
+  {
+   "cnpj": "07465635000103",
+   "nome": "CLASSI MAISS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "BOA VISTA",
+   "uf": "RR",
+   "telefone": "9299863893",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "07476775000187",
+   "nome": "SILVANI ANANIAS DE MELLO CARDOSO & CIA LTDA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "RIBEIRAO DO PINHAL",
+   "uf": "PR",
+   "telefone": "4335511185",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "07484811000154",
+   "nome": "MODELATO RIO PRETO COMERCIO DE ROUPAS LTDA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "SAO JOSE DO RIO PRETO",
+   "uf": "SP",
+   "telefone": "1732261229",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "07493297000113",
+   "nome": "ANDRESSA NALESSO DELESPOSTE",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "VENDA NOVA DO IMIGRANTE",
+   "uf": "ES",
+   "telefone": "2899640228",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "07558066000140",
+   "nome": "LEGORE CONFECCOES LTDA",
+   "ramo": "Confecção, sob medida, de peças do vestuário, exceto roupas íntimas",
+   "municipio": "SUZANO",
+   "uf": "SP",
+   "telefone": "1147299144",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "08102996000158",
+   "nome": "EVALDO DANTAS DE MOURA",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "BOA VIAGEM",
+   "uf": "CE",
+   "telefone": "8832477352",
+   "whatsapp": null,
+   "anos": 20
+  },
+  {
+   "cnpj": "03915528000189",
+   "nome": "ERA DO ROCK COMERCIO DE ROUPAS E ACESSORIOS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "TABOAO DA SERRA",
+   "uf": "SP",
+   "telefone": "01179720440",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "05769515000174",
+   "nome": "ATUALITE SERIGRAFIA EM TECIDOS",
+   "ramo": "Estamparia e texturização em fios, tecidos, artefatos têxteis e peças do vestuário",
+   "municipio": "ITU",
+   "uf": "SP",
+   "telefone": "1140235040",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "05747999000150",
+   "nome": "SO FORRO",
+   "ramo": "Comércio atacadista de tecidos",
+   "municipio": "TORITAMA",
+   "uf": "PE",
+   "telefone": "8137411795",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "03911376000146",
+   "nome": "META BORDADOS",
+   "ramo": "Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+   "municipio": "NATAL",
+   "uf": "RN",
+   "telefone": "8432132685",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "03926709000100",
+   "nome": "ARMARINHO N S DE FATIMA",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "PARAMOTI",
+   "uf": "CE",
+   "telefone": "0853201225",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "03928577000156",
+   "nome": "LOJA BB",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "MONTE MOR",
+   "uf": "SP",
+   "telefone": "1998205396",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "05758244000151",
+   "nome": "JOSEFINNA",
+   "ramo": "Comércio varejista de calçados",
+   "municipio": "RECIFE",
+   "uf": "PE",
+   "telefone": "8133264726",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "04537658000198",
+   "nome": "BETH E LILI CONFECCOES",
+   "ramo": "Comercio varejista de artigos de cama, mesa e banho",
+   "municipio": "BRASILIA",
+   "uf": "DF",
+   "telefone": "0613361919",
+   "whatsapp": null,
+   "anos": 25
+  },
+  {
+   "cnpj": "24917767000148",
+   "nome": "TESU'S CONFECCOES",
+   "ramo": "Confecção de roupas profissionais, exceto sob medida",
+   "municipio": "BRASILIA",
+   "uf": "DF",
+   "telefone": "6133013595",
+   "whatsapp": null,
+   "anos": 38
+  },
+  {
+   "cnpj": "70182944000102",
+   "nome": "SILESIA ULISSES TEIXEIRA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "EXU",
+   "uf": "PE",
+   "telefone": "8738791435",
+   "whatsapp": null,
+   "anos": 32
+  },
+  {
+   "cnpj": "07469979000190",
+   "nome": "MR. BROOKS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "ANAPOLIS",
+   "uf": "GO",
+   "telefone": "623214411",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "03911657000107",
+   "nome": "D MAIS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "NATAL",
+   "uf": "RN",
+   "telefone": "842016006",
+   "whatsapp": null,
+   "anos": 26
+  },
+  {
+   "cnpj": "05823868000105",
+   "nome": "ATREVIDA MODAS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "UBAIRA",
+   "uf": "BA",
+   "telefone": "7535442470",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "07490009000177",
+   "nome": "CASA DE BONECA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "PORTO ALEGRE",
+   "uf": "RS",
+   "telefone": "5132221662",
+   "whatsapp": null,
+   "anos": 21
+  },
+  {
+   "cnpj": "08111727000158",
+   "nome": "08.111.727 MARCOS WAGNER VILAROUCA AMANCIO",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "FORTALEZA",
+   "uf": "CE",
+   "telefone": "8592618524",
+   "whatsapp": null,
+   "anos": 20
+  },
+  {
+   "cnpj": "05746148000193",
+   "nome": "G K S COMERCIO DE BIJUTERIAS LTDA",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "SANTAREM",
+   "uf": "PA",
+   "telefone": "9391241704",
+   "whatsapp": null,
+   "anos": 23
+  },
+  {
+   "cnpj": "08186244000112",
+   "nome": "08.186.244 LEIDIANE NUNES ALVES LEAL",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "CARMO DO PARANAIBA",
+   "uf": "MG",
+   "telefone": "3438512240",
+   "whatsapp": null,
+   "anos": 20
+  },
+  {
+   "cnpj": "10144272000119",
+   "nome": "DINHO BOLSAS & ACESSORIOS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "FEIRA DE SANTANA",
+   "uf": "BA",
+   "telefone": "7530247469",
+   "whatsapp": null,
+   "anos": 18
+  },
+  {
+   "cnpj": "10145281000124",
+   "nome": "MODA JOVEM",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "BARRA DA ESTIVA",
+   "uf": "BA",
+   "telefone": "7734501280",
+   "whatsapp": null,
+   "anos": 18
+  },
+  {
+   "cnpj": "10237977000180",
+   "nome": "J B MODAS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "SAO PAULO",
+   "uf": "SP",
+   "telefone": "1125521226",
+   "whatsapp": null,
+   "anos": 18
+  },
+  {
+   "cnpj": "12155531000132",
+   "nome": "DOMINIQUE FASHION MODAS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "VARGINHA",
+   "uf": "MG",
+   "telefone": "3598432943",
+   "whatsapp": null,
+   "anos": 16
+  },
+  {
+   "cnpj": "08140439000121",
+   "nome": "LUDMILLA FROTA NOIVAS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "GUANAMBI",
+   "uf": "BA",
+   "telefone": "7788156044",
+   "whatsapp": null,
+   "anos": 20
+  },
+  {
+   "cnpj": "13910324000109",
+   "nome": "REJANE CHAVES ARAUJO 69801959568",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "JACOBINA",
+   "uf": "BA",
+   "telefone": "7499913662",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13911262000150",
+   "nome": "WILTON DE OLIVEIRA PEREIRA 78070619104",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "AGUAS LINDAS DE GOIAS",
+   "uf": "GO",
+   "telefone": "6192966126",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13913882000128",
+   "nome": "13.913.882 VANIA SCHNEIDER",
+   "ramo": "Confecção, sob medida, de peças do vestuário, exceto roupas íntimas",
+   "municipio": "IVOTI",
+   "uf": "RS",
+   "telefone": "5198976045",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13914063000103",
+   "nome": "LUZIA CREPALDI 82716714649",
+   "ramo": "Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+   "municipio": "JOAO MONLEVADE",
+   "uf": "MG",
+   "telefone": "3185515168",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13914196000171",
+   "nome": "NEUSA SIQUEIRA CANTARIO FERNANDES 09482108850",
+   "ramo": "Confecção, sob medida, de peças do vestuário, exceto roupas íntimas",
+   "municipio": "GUARULHOS",
+   "uf": "SP",
+   "telefone": "1161041173",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13914784000105",
+   "nome": "VERA LUCIA FERREIRA MINARINI 80582966604",
+   "ramo": "Fabricação de artefatos têxteis para uso doméstico",
+   "municipio": "MURIAE",
+   "uf": "MG",
+   "telefone": "3288625069",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13915899000114",
+   "nome": "JUAREZ DOS SANTOS CASTRO 19936722817",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "PRAIA GRANDE",
+   "uf": "SP",
+   "telefone": "1391069446",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13916483000110",
+   "nome": "13.916.483 ROSENILDA TEODORA DA SILVA FORTUNA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "PINGO D'AGUA",
+   "uf": "MG",
+   "telefone": "3387045608",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13917952000116",
+   "nome": "BEATRIZ ALVES DE SOUZA AGUIAR 82965234187",
+   "ramo": "Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+   "municipio": "SITIO NOVO DO TOCANTINS",
+   "uf": "TO",
+   "telefone": "6384352243",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13918760000124",
+   "nome": "T J CONFECCOES",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "MANAUS",
+   "uf": "AM",
+   "telefone": "9282076161",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "13911589000121",
+   "nome": "ZULEIDE BOAVENTURA DOS SANTOS 26188279534",
+   "ramo": "Confecção de roupas íntimas",
+   "municipio": "SIMOES FILHO",
+   "uf": "BA",
+   "telefone": "7132960604",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "08151457000109",
+   "nome": "VOGABOX",
+   "ramo": "Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+   "municipio": "SAO PAULO",
+   "uf": "SP",
+   "telefone": "1126939282",
+   "whatsapp": null,
+   "anos": 20
+  },
+  {
+   "cnpj": "13917263000101",
+   "nome": "ALESSANDRA FARIAS DE MELO 25447223806",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "SAO PAULO",
+   "uf": "SP",
+   "telefone": "1192737346",
+   "whatsapp": null,
+   "anos": 15
+  },
+  {
+   "cnpj": "15862744000192",
+   "nome": "MARIA LUZIA DE ANDRADE 80421970634",
+   "ramo": "Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+   "municipio": "BETIM",
+   "uf": "MG",
+   "telefone": "3130517211",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15863430000104",
+   "nome": "15.863.430 DONATILA TEREZA REIS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "PETROLINA",
+   "uf": "PE",
+   "telefone": "8739858026",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15863446000117",
+   "nome": "IVANETH SANTOS RODRIGUES 03955721779",
+   "ramo": "Comercio varejista de artigos de cama, mesa e banho",
+   "municipio": "SAO JOAO DA BARRA",
+   "uf": "RJ",
+   "telefone": "2298708733",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15864220000130",
+   "nome": "DENISE SIQUEIRA FERNANDES 58425462649",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "CONTAGEM",
+   "uf": "MG",
+   "telefone": "3133645040",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15864931000105",
+   "nome": "AIRTON SEBASTIAO RIBEIRO 03141653631",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "BELO HORIZONTE",
+   "uf": "MG",
+   "telefone": "3135040172",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15865180000141",
+   "nome": "GRAZIELE VIEIRA PEREIRA 06275643994",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "JOINVILLE",
+   "uf": "SC",
+   "telefone": "4734267995",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15865518000165",
+   "nome": "ALESSANDRA DE JESUS PIRES ALVES MENEZES 03742934732",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "NOVA IGUACU",
+   "uf": "RJ",
+   "telefone": "2130279406",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15865562000175",
+   "nome": "ALINE MODAS",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "IRATI",
+   "uf": "PR",
+   "telefone": "4299307590",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15866522000148",
+   "nome": "MARIA APARECIDA DE OLIVEIRA 65469933172",
+   "ramo": "Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias",
+   "municipio": "APARECIDA DE GOIANIA",
+   "uf": "GO",
+   "telefone": "6296017359",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15867368000129",
+   "nome": "MARIA DAS GRACAS AMORIM LIMA 41855701391",
+   "ramo": "Comercio varejista de artigos de cama, mesa e banho",
+   "municipio": "BRASILIA",
+   "uf": "DF",
+   "telefone": "6192558747",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15868412000115",
+   "nome": "ELIENE LIMA FERREIRA 91354129504",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "CAMACARI",
+   "uf": "BA",
+   "telefone": "7136211096",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15868495000142",
+   "nome": "ALESSANDRA DARIVA 03830431902",
+   "ramo": "Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+   "municipio": "CAMBARA",
+   "uf": "PR",
+   "telefone": "4335324037",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15868775000150",
+   "nome": "PEDRO LAURI ALMEIDA DE MELLO 48169145015",
+   "ramo": "Comercio varejista de artigos de cama, mesa e banho",
+   "municipio": "HARMONIA",
+   "uf": "RS",
+   "telefone": "5199991863",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15870319000145",
+   "nome": "15.870.319 ROSEMARY MARIA DA SILVA VITORIA",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "CORONEL FABRICIANO",
+   "uf": "MG",
+   "telefone": "3187229888",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15871459000138",
+   "nome": "ELIETE DE OLIVEIRA VIEIRA CAZO 19096393899",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "BAURU",
+   "uf": "SP",
+   "telefone": "1488208224",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15871642000133",
+   "nome": "FERNANDO ANTONIO DE FREITAS 92940820406",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "RIACHO DOS CAVALOS",
+   "uf": "PB",
+   "telefone": "8396366853",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15872035000198",
+   "nome": "15.872.035 LUZINETE MARIA DE OLIVEIRA LIMA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "VARZEA GRANDE",
+   "uf": "MT",
+   "telefone": "6584192490",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "15873315000110",
+   "nome": "15.873.315 MARIA DE FATIMA CARVALHO",
+   "ramo": "Comercio varejista de artigos de armarinho",
+   "municipio": "TERESINA",
+   "uf": "PI",
+   "telefone": "8688211820",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "16436774000108",
+   "nome": "VILLAGE",
+   "ramo": "Comércio varejista de calçados",
+   "municipio": "RIO VERDE",
+   "uf": "GO",
+   "telefone": "6436210585",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "09044235031543",
+   "nome": "Q1 COMERCIAL DE ROUPAS S.A.",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "MARILIA",
+   "uf": "SP",
+   "telefone": "1130480751",
+   "whatsapp": null,
+   "anos": 14
+  },
+  {
+   "cnpj": "08161011000165",
+   "nome": "RUBIN BROS BOUTIQUE LTDA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "SAO PAULO",
+   "uf": "SP",
+   "telefone": "1139366291",
+   "whatsapp": null,
+   "anos": 20
+  },
+  {
+   "cnpj": "15870183000173",
+   "nome": "15.870.183 SONIA MARIA LIMA DA COSTA",
+   "ramo": "Comércio varejista de artigos do vestuário e acessórios",
+   "municipio": "ARACATI",
+   "uf": "CE",
+   "telefone": "8834211464",
+   "whatsapp": null,
+   "anos": 14
+  }
+ ],
+ "atualizadoEm": null
+}

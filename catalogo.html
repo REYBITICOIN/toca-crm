@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toca da Onça — Catálogo</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ouro:#FFD700;--ouro2:#B8860B}
+  *{box-sizing:border-box;margin:0;padding:0;font-family:'Montserrat',sans-serif}
+  body{background:#0a0a0a;color:#fff;padding:14px}
+  .topo{text-align:center;padding:14px 0 18px}
+  .topo h1{color:var(--ouro);letter-spacing:3px;font-size:26px}
+  .topo p{color:#888;letter-spacing:4px;font-size:12px}
+  select{width:100%;max-width:340px;margin:0 auto 16px;display:block;padding:10px;border-radius:8px;background:#161616;color:#fff;border:1px solid #333}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+  .card{background:#111;border:1px solid rgba(255,215,0,.2);border-radius:12px;overflow:hidden;cursor:pointer}
+  .card .img{height:200px;background:#000 center/cover no-repeat;position:relative}
+  .badge{position:absolute;top:6px;right:6px;background:rgba(0,0,0,.6);color:var(--ouro);border-radius:12px;padding:2px 8px;font-size:11px}
+  .card .info{padding:10px}
+  .card .nome{font-size:13px;min-height:34px;line-height:1.3}
+  .card .tam{color:#888;font-size:11px;margin:3px 0}
+  .card .preco{color:var(--ouro);font-size:19px;font-weight:800;margin-top:4px}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:14px;z-index:10}
+  .modal.on{display:flex}
+  .box{background:#0d0d0d;border:1px solid var(--ouro);border-radius:12px;max-width:820px;width:100%;max-height:92vh;overflow:auto;padding:18px}
+  .box .row{display:flex;gap:16px;flex-wrap:wrap}
+  .box .col{flex:1;min-width:260px}
+  .principal{height:320px;background:#000 center/contain no-repeat;border-radius:8px}
+  .thumbs{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+  .thumbs div{width:52px;height:52px;border-radius:6px;background:#000 center/cover;cursor:pointer;border:1px solid #333}
+  .thumbs div.sel{border:2px solid var(--ouro)}
+  .desc{color:#aaa;font-size:13px;line-height:1.6;max-height:130px;overflow:auto;margin:8px 0}
+  .tams span{display:inline-block;padding:8px 12px;margin:4px 6px 0 0;border-radius:14px;background:rgba(255,255,255,.1);cursor:pointer;font-size:14px}
+  .tams span.sel{background:var(--ouro);color:#111;font-weight:600}
+  .btn{display:block;width:100%;padding:14px;border:none;border-radius:8px;font-weight:600;font-size:15px;cursor:pointer;margin-top:12px}
+  .btn.ouro{background:var(--ouro);color:#111}
+  .btn.zap{background:#25d366;color:#fff}
+  .cesta{position:fixed;bottom:0;left:0;right:0;background:#0a0a0a;border-top:1px solid var(--ouro);padding:12px;display:none}
+  .cesta.on{display:block}
+  .close{float:right;color:#888;font-size:26px;cursor:pointer;line-height:1}
+</style>
+</head>
+<body>
+<div class="topo"><h1>TOCA DA ONÇA</h1><p>CATÁLOGO · MODAS</p></div>
+<select id="cat"><option value="TODAS">Todas as categorias</option></select>
+<div class="grid" id="grid"></div>
+
+<div class="modal" id="modal"><div class="box" id="box"></div></div>
+<div class="cesta" id="cesta"></div>
+
+<script>
+const URL="https://wwwzcdmiusaulwlfrlfu.supabase.co/rest/v1";
+const KEY="sb_publishable_g2Yl9toMotRnXSZPmc1JPQ_tiL9wprf";
+const WHATS="5512991008498";
+const brl=v=>"R$ "+Number(v||0).toLocaleString("pt-BR",{minimumFractionDigits:2});
+let produtos=[],cesta={};
+
+fetch(URL+"/products?select=id,title,price,images,category,sizes,description&status=eq.active&price=gt.0&order=views.desc&limit=60",{headers:{apikey:KEY,Authorization:"Bearer "+KEY}})
+ .then(r=>r.json()).then(d=>{produtos=(d||[]).filter(p=>Array.isArray(p.images)&&p.images[0]);montaCat();render();});
+
+function montaCat(){const cs=[...new Set(produtos.map(p=>p.category).filter(Boolean))].sort();const s=document.getElementById("cat");cs.forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;s.appendChild(o);});s.onchange=render;}
+function render(){const cat=document.getElementById("cat").value;const l=cat==="TODAS"?produtos:produtos.filter(p=>p.category===cat);
+ document.getElementById("grid").innerHTML=l.map((p,i)=>`<div class="card" onclick="abrir(${produtos.indexOf(p)})"><div class="img" style="background-image:url(${p.images[0]})">${p.images.length>1?`<span class="badge">▦ ${p.images.length}</span>`:""}</div><div class="info"><div class="nome">${p.title}</div>${Array.isArray(p.sizes)&&p.sizes.length?`<div class="tam">Tam: ${p.sizes.join(" · ")}</div>`:""}<div class="preco">${brl(p.price)}</div></div></div>`).join("");}
+let fotoAtual=0,tamAtual="";
+function abrir(idx){const p=produtos[idx];fotoAtual=0;tamAtual=(p.sizes&&p.sizes[0])||"";
+ const box=document.getElementById("box");box.dataset.idx=idx;
+ box.innerHTML=`<span class="close" onclick="fechar()">×</span><div class="row"><div class="col"><div class="principal" id="pri" style="background-image:url(${p.images[0]})"></div><div class="thumbs">${p.images.map((im,i)=>`<div class="${i==0?'sel':''}" onclick="troca(${i})" style="background-image:url(${im})"></div>`).join("")}</div></div><div class="col"><h3>${p.title}</h3><div class="preco" style="color:var(--ouro);font-size:24px;font-weight:800;margin:6px 0">${brl(p.price)}</div>${p.description?`<div class="desc">${p.description}</div>`:""}${Array.isArray(p.sizes)&&p.sizes.length?`<div>Tamanho:<div class="tams" id="tams">${p.sizes.map((s,i)=>`<span class="${i==0?'sel':''}" onclick="pickTam('${s}',this)">${s}</span>`).join("")}</div></div>`:""}<button class="btn ouro" onclick="escolher(${idx})">Escolher${tamAtual?" (Tam "+tamAtual+")":""}</button></div></div>`;
+ document.getElementById("modal").classList.add("on");}
+function troca(i){const p=produtos[document.getElementById("box").dataset.idx];fotoAtual=i;document.getElementById("pri").style.backgroundImage="url("+p.images[i]+")";document.querySelectorAll(".thumbs div").forEach((d,j)=>d.className=j==i?"sel":"");}
+function pickTam(s,el){tamAtual=s;document.querySelectorAll("#tams span").forEach(x=>x.className="");el.className="sel";}
+function fechar(){document.getElementById("modal").classList.remove("on");}
+function escolher(idx){const p=produtos[idx];const k=p.id+(tamAtual?"|"+tamAtual:"");cesta[k]=cesta[k]||{...p,tam:tamAtual,qtd:0};cesta[k].qtd++;fechar();renderCesta();}
+function tira(k){delete cesta[k];renderCesta();}
+function renderCesta(){const it=Object.entries(cesta);const c=document.getElementById("cesta");if(!it.length){c.classList.remove("on");return;}c.classList.add("on");const tot=it.reduce((s,[,i])=>s+Number(i.price)*i.qtd,0);
+ c.innerHTML=`<div style="margin-bottom:8px"><b>${it.length} peça(s) · ${brl(tot)}</b> ${it.map(([k,i])=>`<span style="background:rgba(255,215,0,.15);color:var(--ouro);border-radius:10px;padding:3px 8px;margin:2px;display:inline-block;cursor:pointer" onclick="tira('${k}')">${i.qtd}x ${i.title.slice(0,14)}${i.tam?" "+i.tam:""} ×</span>`).join("")}</div><button class="btn zap" onclick="pedir()">✆ Fazer pedido no WhatsApp</button>`;}
+function pedir(){let m="Olá! Quero fazer um pedido na Toca da Onça 🐆%0a%0a";Object.values(cesta).forEach(i=>m+=`• ${i.qtd}x ${i.title}${i.tam?" (Tam "+i.tam+")":""} — ${brl(i.price)}%0a`);const tot=Object.values(cesta).reduce((s,i)=>s+Number(i.price)*i.qtd,0);m+=`%0a*Total: ${brl(tot)}*`;window.open("https://wa.me/"+WHATS+"?text="+m,"_blank");}
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+{
+  "totalClientes": 7542,
+  "quente": 53,
+  "morno": 58,
+  "frio": 55,
+  "naoSegmentados": 7376,
+  "qtdVendas": 10,
+  "caixaHoje": 834,
+  "lucroLiquido": 350.28,
+  "custoTotal": 417,
+  "comissaoTotal": 41.7,
+  "vendas": [
+    {
+      "nome": "Kit 12 Relogios",
+      "custo": 200,
+      "venda": 400,
+      "lucro": 168
+    },
+    {
+      "nome": "Calca Jeans Skinny",
+      "custo": 40,
+      "venda": 80,
+      "lucro": 33.6
+    },
+    {
+      "nome": "Vestido Longo Luxo",
+      "custo": 30,
+      "venda": 60,
+      "lucro": 25.2
+    },
+    {
+      "nome": "Conjunto Fitness",
+      "custo": 28,
+      "venda": 55,
+      "lucro": 22.6
+    },
+    {
+      "nome": "Blusa Pedraria",
+      "custo": 25,
+      "venda": 50,
+      "lucro": 21
+    },
+    {
+      "nome": "Conjunto Praia",
+      "custo": 24,
+      "venda": 48,
+      "lucro": 20.16
+    }
+  ],
+  "regioes": [
+    {
+      "uf": "SP",
+      "total": 1637
+    },
+    {
+      "uf": "PE",
+      "total": 316
+    },
+    {
+      "uf": "MG",
+      "total": 143
+    },
+    {
+      "uf": "RS",
+      "total": 124
+    },
+    {
+      "uf": "PR",
+      "total": 116
+    },
+    {
+      "uf": "SC",
+      "total": 112
+    },
+    {
+      "uf": "RJ",
+      "total": 96
+    },
+    {
+      "uf": "BA",
+      "total": 76
+    },
+    {
+      "uf": "CE",
+      "total": 71
+    },
+    {
+      "uf": "GO",
+      "total": 61
+    },
+    {
+      "uf": "PB",
+      "total": 37
+    },
+    {
+      "uf": "PA",
+      "total": 32
+    }
+  ],
+  "revendedoras": 3110,
+  "fornecedores": 86,
+  "atualizadoEm": "2026-07-05T00:54:59.664Z"
+}

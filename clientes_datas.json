@@ -1,0 +1,9 @@
+{
+  "modo": "exemplo",
+  "aniversariantes": [
+    { "nome": "Maria Aparecida", "uf": "SP", "dia": "hoje", "tipo": "aniversário", "felicitar": true },
+    { "nome": "Joana Silva", "uf": "PE", "dia": "hoje", "tipo": "aniversário", "felicitar": true },
+    { "nome": "Cleide (esposa do Sr. Antônio)", "uf": "SP", "dia": "amanhã", "tipo": "família", "felicitar": true }
+  ],
+  "atualizadoEm": null
+}

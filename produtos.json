@@ -1,0 +1,9 @@
+{
+  "produtos": [
+    { "codigo": "7891000100101", "nome": "Blusinha Alcinha Canelada", "precoEntrada": 9.9, "precoLoja": 19.9, "foto": null, "estoque": 40 },
+    { "codigo": "7891000100102", "nome": "Vestido Curto Maisa", "precoEntrada": 18.0, "precoLoja": 36.0, "foto": null, "estoque": 25 },
+    { "codigo": "7891000100103", "nome": "Conjunto Fitness Suplex", "precoEntrada": 28.0, "precoLoja": 55.0, "foto": null, "estoque": 18 },
+    { "codigo": "7891000100104", "nome": "Calça Jeans Skinny", "precoEntrada": 40.0, "precoLoja": 80.0, "foto": null, "estoque": 12 },
+    { "codigo": "7891000100105", "nome": "Short Jogger Moletom", "precoEntrada": 15.0, "precoLoja": 30.0, "foto": null, "estoque": 30 }
+  ]
+}

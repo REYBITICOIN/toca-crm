@@ -1,0 +1,15 @@
+{
+  "modo": "exemplo",
+  "termo": "vestido feminino",
+  "produtos": [
+    { "titulo": "Vestido Longo Festa Alça", "preco": 119.9, "vendidos": 850, "vendedor": "MODA_PREMIUM_SP", "uf": "SP", "reputacao": "verde" },
+    { "titulo": "Vestido Midi Floral Verão", "preco": 89.9, "vendidos": 1240, "vendedor": "LOJA_TENDENCIA", "uf": "SP", "reputacao": "verde" },
+    { "titulo": "Vestido Curto Canelado", "preco": 59.9, "vendidos": 3100, "vendedor": "ATACADO_FEM", "uf": "PR", "reputacao": "verde" },
+    { "titulo": "Vestido Tubinho Básico", "preco": 49.9, "vendidos": 2200, "vendedor": "FASHION_STORE", "uf": "SP", "reputacao": "amarelo" },
+    { "titulo": "Vestido Malha Envelope", "preco": 45.0, "vendidos": 1780, "vendedor": "REVENDA_MODA", "uf": "MG", "reputacao": "verde" },
+    { "titulo": "Vestido Ombro a Ombro", "preco": 39.9, "vendidos": 4500, "vendedor": "PRECO_BAIXO_ML", "uf": "SP", "reputacao": "verde" },
+    { "titulo": "Vestido Ciganinha Estampado", "preco": 34.9, "vendidos": 5200, "vendedor": "MEGA_MODA", "uf": "SC", "reputacao": "verde" },
+    { "titulo": "Vestido Regata Verão Kit", "preco": 29.9, "vendidos": 6800, "vendedor": "IMPORTADOS_BR", "uf": "SP", "reputacao": "amarelo" }
+  ],
+  "atualizadoEm": null
+}
